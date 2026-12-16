@@ -1,0 +1,289 @@
+{
+ "summary": {
+  "n": 30,
+  "accuracy": 0.767,
+  "abstain_rate": 0.0,
+  "per_label": {
+   "fraud_unclear": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "support": 10
+   },
+   "other": {
+    "precision": 0.643,
+    "recall": 0.9,
+    "f1": 0.75,
+    "support": 10
+   },
+   "paid_unclear": {
+    "precision": 0.818,
+    "recall": 0.9,
+    "f1": 0.857,
+    "support": 10
+   }
+  },
+  "confusion": {
+   "paid_unclear": {
+    "paid_unclear": 9,
+    "other": 1
+   },
+   "fraud_unclear": {
+    "fraud_unclear": 5,
+    "other": 4,
+    "paid_unclear": 1
+   },
+   "other": {
+    "other": 9,
+    "paid_unclear": 1
+   }
+  },
+  "latency_ms": {
+   "p50": 1343,
+   "p95": 2447
+  },
+  "accuracy_hard": 0.643
+ },
+ "rows": [
+  {
+   "case_id": "G-01",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1850,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-02",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1617,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-03",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1365,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-04",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1252,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-05",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1563,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-06",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1585,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-07",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1348,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-08",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1250,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-09",
+   "expected": "paid_unclear",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1303,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-10",
+   "expected": "paid_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1297,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-11",
+   "expected": "fraud_unclear",
+   "predicted": "fraud_unclear",
+   "status": "ok",
+   "duration_ms": 1833,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-12",
+   "expected": "fraud_unclear",
+   "predicted": "fraud_unclear",
+   "status": "ok",
+   "duration_ms": 1548,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-13",
+   "expected": "fraud_unclear",
+   "predicted": "fraud_unclear",
+   "status": "ok",
+   "duration_ms": 1990,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-14",
+   "expected": "fraud_unclear",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1142,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-15",
+   "expected": "fraud_unclear",
+   "predicted": "fraud_unclear",
+   "status": "ok",
+   "duration_ms": 1599,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-16",
+   "expected": "fraud_unclear",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1338,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-17",
+   "expected": "fraud_unclear",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1459,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-18",
+   "expected": "fraud_unclear",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1364,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-19",
+   "expected": "fraud_unclear",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1496,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-20",
+   "expected": "fraud_unclear",
+   "predicted": "fraud_unclear",
+   "status": "ok",
+   "duration_ms": 1232,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-21",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1086,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-22",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 2447,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-23",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 3210,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-24",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1072,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-25",
+   "expected": "other",
+   "predicted": "paid_unclear",
+   "status": "ok",
+   "duration_ms": 1307,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-26",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1065,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-27",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 931,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-28",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1073,
+   "difficulty": "easy"
+  },
+  {
+   "case_id": "G-29",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1021,
+   "difficulty": "hard"
+  },
+  {
+   "case_id": "G-30",
+   "expected": "other",
+   "predicted": "other",
+   "status": "ok",
+   "duration_ms": 1074,
+   "difficulty": "hard"
+  }
+ ]
+}

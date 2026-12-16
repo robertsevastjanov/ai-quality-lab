@@ -1,0 +1,5 @@
+{
+  "baseline":    {"min_accuracy": 0.40, "max_abstain_rate": 0.10},
+  "definitions": {"min_accuracy": 0.00, "max_abstain_rate": 1.00},
+  "structured":  {"min_accuracy": 0.70, "max_abstain_rate": 0.05}
+}
