@@ -103,5 +103,5 @@ flowchart LR
 
 ## Licence and provenance
 
-MIT, see [LICENSE](LICENSE). `production.py` is copied from record-qa by the same author. Written with the
-help of an AI coding assistant (Claude); I specified, reviewed and ran the experiments.
+MIT, see [LICENSE](LICENSE). `production.py` is copied from record-qa by the same author.
+Author: Roberts Sevastjanovs.
